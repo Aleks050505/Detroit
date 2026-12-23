@@ -12,10 +12,12 @@ namespace project_new_new
 
             Android RK200 = new Android("RK200" , 95);
             RK200.ExperienceStress(25);
+            RK200.Analysis("RK200", 95);
 
             
             DetectiveAndroid Bob = new DetectiveAndroid( "BOB800" , 100, 5);
             Bob.ExperienceStress(10);
+            Bob.Analysis("BOB800" , 100);
             Bob.ReconstructCrimeScene();
 
 
@@ -75,6 +77,8 @@ namespace project_new_new
                 
                 
             }
+            // тестирую "=>"
+            public void Analysis(string model, int BiocomponentCharge) => Console.WriteLine($"Мдель: {Model}, заряд батареи: {BiocomponentCharge}");
     }
     public class DetectiveAndroid : Android
     {
@@ -99,6 +103,7 @@ namespace project_new_new
             Console.WriteLine($"=========== Реконструкция места преступления =========");
             
         }
+
     }
     
 }
