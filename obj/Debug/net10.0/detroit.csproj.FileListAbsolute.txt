@@ -1,0 +1,14 @@
+C:\Users\User\Documents\detroit\bin\Debug\net10.0\detroit.exe
+C:\Users\User\Documents\detroit\bin\Debug\net10.0\detroit.deps.json
+C:\Users\User\Documents\detroit\bin\Debug\net10.0\detroit.runtimeconfig.json
+C:\Users\User\Documents\detroit\bin\Debug\net10.0\detroit.dll
+C:\Users\User\Documents\detroit\bin\Debug\net10.0\detroit.pdb
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.AssemblyInfoInputs.cache
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.AssemblyInfo.cs
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.dll
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\refint\detroit.dll
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.pdb
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.genruntimeconfig.cache
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\ref\detroit.dll
