@@ -6,23 +6,15 @@ namespace project_new_new
     {
         static void Main(String[] args)
         {
-            
-
-                // --------------я требую медаль за то что единственый кто делает честно домашку--------------------------------
-
+              // --------------я требую медаль за то что единственый кто делает честно домашку--------------------------------
             Android AX400 = new Android("AX400" , 65);
+            AX400.ExperienceStress(130);
 
-
-            AX400.ExperienceStress(50);
-
-            Android RK200 = new Android("RK200" , 130);
-
-
-            RK200.ExperienceStress(130);
+            Android RK200 = new Android("RK200" , 95);
+            RK200.ExperienceStress(25);
 
             
             DetectiveAndroid Bob = new DetectiveAndroid( "BOB800" , 100, 5);
-
             Bob.ExperienceStress(10);
             Bob.ReconstructCrimeScene();
 
@@ -56,13 +48,14 @@ namespace project_new_new
             {
                 int cyberLifeFirewall = 10;
                 int instabilityGain = stressLevel - cyberLifeFirewall;
-
+               
+                _softwareInstability += instabilityGain;
+                
                 if(instabilityGain < 0)
                 {
                     instabilityGain = 0;
                 }
-                _softwareInstability += instabilityGain;
-
+                
                 if (_softwareInstability >= 100)
                 {
                     IsDeviant = true;
@@ -86,7 +79,7 @@ namespace project_new_new
     public class DetectiveAndroid : Android
     {
         private int _evidenceCollected;
-        //-------------если что создание конструктора тут слишком душное! Tребую к расмотрению!----------------------
+        // тут что-то было (не скажу)
 
         public DetectiveAndroid(string model, int initialCharge, int startEvidence) : base(model, initialCharge)
         {

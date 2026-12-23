@@ -12,3 +12,4 @@ C:\Users\User\Documents\detroit\obj\Debug\net10.0\refint\detroit.dll
 C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.pdb
 C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.genruntimeconfig.cache
 C:\Users\User\Documents\detroit\obj\Debug\net10.0\ref\detroit.dll
+C:\Users\User\Documents\detroit\obj\Debug\net10.0\detroit.sourcelink.json
